@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {margin: 0; padding: 0; box-sizing: border-box;}
+body {font-size: 16px; line-height: 145%; font-family: "Poppins", sans-serif; overflow-x: hidden; scroll-behavior: smooth;}
+p, ul, li { padding: 0; margin: 0;}
+h1, h2, h3, h4, h5, h6 { padding: 0; margin: 0;}
+a {text-decoration: none; }
+li {list-style: none;}
+h1 {font-size: 50px;}
+h2 {font-size: 35px;}
+h3 {font-size: 30px;}
+h4 {font-size: 25px;}
+
+:root {
+    --white: #ffffff;
+    --blue: #373d94;
+}
+.btn {font-size: 16px; color: var(--white); border-radius: 5px; border: 1px solid var(--blue); transition: all ease-in-out 0.5s; background-color: var(--blue); padding: 8px 25px; }
+.navbar-toggler:focus, .btn:focus {outline: 0; box-shadow: none;}
+.navbar-toggler.mobile-menu span:first-child {rotate: 45deg;}
+.navbar-toggler.mobile-menu span:nth-child(2) {display: none;}
+.navbar-toggler.mobile-menu span:last-child {rotate: -45deg; bottom: 10px; left: 0px;}
+.btn:hover {color: var(--white); opacity: .8;}
+header {padding: 20px 0;}
+
+.navbar-nav .nav-item {margin-right: 20px;}
+.navbar-toggler span {width: 100%; height: 2px; z-index: 9999; background-color: var(--blue); position: absolute; left: 0; transition: 0.5s;}
+.navbar-toggler.mobile-menu span {background-color: var(--white);}
+.navbar-toggler span:last-child {bottom: -5px;}
+.navbar-toggler span:first-child {top: -5px;}
+.navbar-toggler {position: relative;}
+
+@media (max-width: 991px){
+    .collapse-right {position: fixed !important;top: 0px !important;right: 0 !important;width: 450px !important;height: 100vh !important; background-color: rgba(36, 45, 60, 1) !important;box-shadow: -2px 0 5px rgba(0,0,0,0.1) !important;transform: translateX(100%) !important; transition: transform 0.3s ease !important;z-index: 1050 !important; text-align: center;}
+    .collapse-right.show {transform: translateX(0%) !important;}
+    .navbar-light .collapse-right .navbar-nav .nav-link {color: var(--white);}
+    .navbar-nav {align-items: center; justify-content: center; height: 100%;}
+    .top-nav-btn {position: absolute; top: 5px; right: 60px;}
+    .navbar-nav .nav-item {margin-right: 0;}
+}
+
+@media (max-width: 575px){
+    .collapse-right {width: 100% !important;}
+}
